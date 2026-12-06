@@ -1,0 +1,15 @@
+# the game's own code and data, and anything derived from it, never go in the repo
+game/
+src/gen/
+hd/
+build/
+installer/Output/
+enchantia.exe
+enchantia.ini
+enchantia.log
+misses.txt
+screenshots/
+__pycache__/
+*.bmp
+*.ppm
+out/
